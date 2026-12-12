@@ -1379,7 +1379,7 @@
                     <div class="exp-group">
                         <span class="exp-lead">Retrieval, distributed training &amp; prompt optimization</span>
                         <p>
-                            I added a news-relevance pipeline to the intraday FX system using BM25, Qwen3 Embedding, reciprocal rank fusion, and Qwen3 Reranker; scaled LLM fine-tuning to single-node multi-GPU DDP; and added GEPA prompt optimization with <strong>gpt-oss-120b</strong> as the reflection model.
+                            I added a news-relevance pipeline to the intraday FX system using BM25, Qwen3 Embedding, reciprocal rank fusion, and Qwen3 Reranker; scaled LLM fine-tuning to single-node multi-GPU DDP; and added GEPA prompt optimization.
                         </p>
                     </div>
                 </div>
@@ -1400,7 +1400,7 @@
                             I deployed multi-asset, multi-strategy interday equity-options systems and built a scalable, memory-efficient Python backtesting framework supporting multi-asset strategies, signal-based execution, dynamic contract selection, delta hedging, and comprehensive P&amp;L analytics.
                         </p>
                         <p>
-                            I fine-tuned Amazon Chronos-T5 with LoRA on labels derived from the backtesting engine, then used the resulting embeddings to train per-asset TabPFN classifiers. I also built a multi-step, tool-calling signal-mining agent using <strong>gpt-oss-120b</strong> and MCP, later replaced it with a fixed protocol, and evaluated candidates with multiple-testing diagnostics to filter spurious signals.
+                            I fine-tuned Amazon Chronos-T5 with LoRA on labels derived from the backtesting engine, then used the resulting embeddings to train per-asset TabPFN classifiers. I also built a multi-step, tool-calling signal-mining agent using MCP, later replaced it with a fixed protocol, and evaluated candidates with multiple-testing diagnostics to filter spurious signals.
                         </p>
                     </div>
 
@@ -1410,14 +1410,14 @@
                             I deployed multi-asset, multi-strategy intraday equity-options systems. I calibrated a jump-, rate-, and dividend-aware stochastic-volatility model to live option-chain snapshots and implemented Bayesian anomaly detection over its forecasts.
                         </p>
                         <p>
-                            The deployed systems achieved <strong>5&ndash;10% weekly returns on capital at risk</strong>. Their LLM-backed decision layer used deterministic entry gates and fed implied-volatility-skew narratives to <strong>gpt-oss-120b</strong> for hold and exit decisions.
+                            The deployed systems achieved <strong>5&ndash;10% weekly returns on capital at risk</strong>. Their LLM-backed decision layer used deterministic entry gates and fed implied-volatility-skew narratives to an open source model for hold and exit decisions.
                         </p>
                     </div>
 
                     <div class="exp-group">
                         <span class="exp-lead">Intraday FX</span>
                         <p>
-                            I deployed a QLoRA-tuned Llama-3.1-8B-backed intraday FX trading system. <strong>gpt-oss-20b</strong> compressed news and price action into the inference context.
+                            I deployed a QLoRA-tuned Llama-3.1-8B-backed intraday FX trading system. An open source model compressed news and price action into the inference context.
                         </p>
                         <p>
                             I fine-tuned a frozen NF4 base with rank-16 LoRA, evaluated held-out accuracy and precision for base and adapted policies using vLLM continuous batching, and built an OpenAI-compatible vLLM endpoint with versioned adapter promotion and storage-backed rollback.
